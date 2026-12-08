@@ -45,7 +45,7 @@ export const FOCUS = [
   { id: 'edge', label: 'Edge AI', x: 0.34, y: 0.62, evidence: ['amr', 'vanguard', 'amakh'] },
   { id: 'robotics', label: 'Robotics', x: 0.16, y: 0.8, evidence: ['amr', 'icammae'] },
   { id: 'genai', label: 'Generative AI', x: 0.7, y: 0.24, evidence: ['tripify', 'medibuddy'] },
-  { id: 'agentic', label: 'Agentic AI & RAG', x: 0.84, y: 0.5, evidence: ['tripify'] },
+  { id: 'agentic', label: 'Agentic AI & RAG', x: 0.84, y: 0.5, evidence: ['tripify', 'codetrappers'] },
   { id: 'nlp', label: 'NLP', x: 0.62, y: 0.72, evidence: ['stagezero', 'medibuddy'] },
   { id: 'xai', label: 'Explainable AI', x: 0.47, y: 0.4, evidence: ['docuwise'] },
   { id: 'web', label: 'Frontend & Automation', x: 0.9, y: 0.93, evidence: ['codetrappers', 'tripify'] },
@@ -100,11 +100,13 @@ export const EXPERIENCE = [
       { value: '6', label: 'Regional markets' },
     ],
     highlights: [
+      'Counsel Agent: built an AI corporate-counsel agent that reads a company’s legal mailbox, separates legal from non-legal mail, links each email to a matter, checks contracts against the company playbook, researches Indian statutes and drafts cited replies for a named lawyer. Claude can only read and draft; a policy engine sends, and only after a recorded human approval, DLP and recipient checks. Every legal statement must quote a retrieved source, verified by an independent checker. Python, FastAPI and the Claude API, with read-only Gmail OAuth, role-based access enforced in the database, an immutable audit log and 176 automated tests plus a pilot-KPI eval suite.',
+      'Custom CRM: built a multi-channel CRM for a retail client with one goal, zero lead loss. Every enquiry (WhatsApp, Instagram, website, WooCommerce, phone, showroom) is matched to one customer, owned, followed up and tracked to won or lost, with a follow-up “Today” queue, drag-and-drop pipeline, admin-configurable fields and stages, and audited CSV export. Next.js 16, TypeScript and Supabase (PostgreSQL, row-level security per role, Edge Functions, Realtime), covered by 490 pgTAP database tests, Vitest, Deno and Playwright suites.',
       'Designed and built 15 sales-outreach website templates across six business niches (auto repair & garages, detailing, weddings, tourism, fitness and industrial), localised for markets including Mexico, the UAE, Saudi Arabia, Oman, the UK and British Columbia.',
       'Made every template data-driven: each business’s details live in a single lead file, so a new prospect demo comes from swapping data instead of rewriting code.',
       'Built with React, Vite and Tailwind CSS v4, using GSAP and Framer Motion for motion design, and shipped live demos to production on Vercel.',
     ],
-    stack: ['React', 'Vite', 'Tailwind CSS v4', 'GSAP', 'Framer Motion', 'Vercel', 'Git'],
+    stack: ['Python', 'FastAPI', 'Claude API', 'Next.js', 'TypeScript', 'Supabase', 'PostgreSQL', 'React', 'Vite', 'Tailwind CSS v4', 'GSAP', 'Framer Motion', 'Vercel', 'Git'],
   },
   {
     id: 'amakh',
@@ -339,7 +341,7 @@ export const SKILL_CLUSTERS = [
 ];
 
 export const SKILLS = [
-  { id: 'python', label: 'Python', cluster: 'lang', refs: ['amakh', 'stagezero', 'tripify', 'amr', 'docuwise', 'vanguard'] },
+  { id: 'python', label: 'Python', cluster: 'lang', refs: ['codetrappers', 'amakh', 'stagezero', 'tripify', 'amr', 'docuwise', 'vanguard'] },
   { id: 'cpp', label: 'C++', cluster: 'lang', refs: ['amr'] },
 
   { id: 'pytorch', label: 'PyTorch', cluster: 'ml', refs: ['amakh', 'vanguard'] },
@@ -366,7 +368,7 @@ export const SKILLS = [
   { id: 'cuda', label: 'CUDA · FP16 AMP', cluster: 'edge', refs: ['vanguard'] },
   { id: 'pwm', label: 'PWM motor control', cluster: 'edge', refs: ['amr', 'icammae'] },
 
-  { id: 'fastapi', label: 'FastAPI', cluster: 'eng', refs: ['tripify'] },
+  { id: 'fastapi', label: 'FastAPI', cluster: 'eng', refs: ['tripify', 'codetrappers'] },
   { id: 'flask', label: 'Flask', cluster: 'eng', refs: ['docuwise'] },
   { id: 'streamlit', label: 'Streamlit', cluster: 'eng', refs: ['vanguard'] },
   { id: 'react', label: 'React', cluster: 'eng', refs: ['tripify', 'codetrappers'] },
